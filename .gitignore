@@ -1,0 +1,35 @@
+# --- Secretos y Entorno ---
+.env
+.env.local
+**/services/backend/.env
+**/services/frontend/.env
+**/.env.*.local
+
+# --- Dependencias ---
+**/node_modules/
+**/vendor/
+**/services/ai-service/__pycache__/
+**/services/ai-service/.venv/
+**/services/ai-service/.pytest_cache/
+
+# --- Laravel Específico ---
+services/backend/storage/*.key
+services/backend/storage/framework/cache/data/*
+services/backend/storage/framework/sessions/*
+services/backend/storage/framework/testing/*
+services/backend/storage/framework/views/*
+services/backend/storage/logs/*.log
+services/backend/public/storage
+services/backend/.phpunit.result.cache
+
+# --- Frontend (Vite/React) ---
+services/frontend/dist/
+services/frontend/dist-ssr/
+*.local
+
+# --- Sistema y IDEs ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
